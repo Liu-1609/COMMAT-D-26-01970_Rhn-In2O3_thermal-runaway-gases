@@ -1,10 +1,10 @@
-# Data and Figure Source Files for COMMAT-D-26-01970
+# Data and Figure Source Files
 
 This repository contains the data, structural models, and figure source files associated with the manuscript:
 
 **Cluster size dependent adsorption and work-function response of lithium-ion battery thermal-runaway gases on Rhn-In2O3 (n=1,2,3)**
 
-Manuscript No.: COMMAT-D-26-01970  
+Manuscript No.: 
 Journal: Computational Materials Science
 
 ## Repository contents
